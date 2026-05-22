@@ -1,0 +1,4 @@
+# One local media file path per line.
+# Lines starting with # are ignored.
+C:\path\to\sample1.mp4
+C:\path\to\sample2.m4a
